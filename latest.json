@@ -1,15 +1,15 @@
 {
-  "version": "0.5.6",
-  "notes": "## [v0.5.6] — 2026-10-05\n\n### 수정\n- **공매도·수급 탭이 몇 달 전 데이터를 경고 없이 보여주던 문제** — KRX 조회가 실패해도 이전에 받아둔 데이터를 아무 표시 없이 그대로 띄워서, 오래된 공매도 잔고·거래·투자자 수급을 최신으로 착각할 수 있었습니다. 이제 갱신에 실패하면 탭 상단에 \"KRX 갱신 실패 · 08/11 기준\"처럼 경고와 데이터 기준일을 띄우고, 누르면 다시 조회합니다.\n\n### 변경\n- **KRX 로그인 실패 원인 안내** — 비밀번호 변경이 필요하거나 아이디를 찾을 수 없어 KRX 로그인이 막힌 경우, \"KRX 비밀번호 변경 필요\"처럼 원인을 그대로 보여줍니다. 누르면 설정의 KRX 계정 화면이 바로 열립니다.",
-  "pub_date": "2026-10-05T03:24:49Z",
+  "version": "0.5.7",
+  "notes": "## [v0.5.7] — 2026-10-17\n\n### 추가\n- **금손매 AI가 이미 켜져 있는 Ollama를 함께 사용** — 같은 맥에 Ollama가 켜져 있고 같은 모델이 받아져 있으면, 금손매가 모델을 따로 띄우지 않고 그 Ollama로 답합니다. 모델 파일과 메모리를 두 번 쓰지 않습니다. 설정 화면에 'Ollama 공용' 표시가 붙고, 다른 앱이 쓰고 있을 수 있어 공용 모델은 금손매에서 지우지 않습니다.\n\n### 수정\n- **Ollama가 꺼져 있을 때 엉뚱한 '모델 설치' 안내가 뜨던 문제** — Ollama로만 받아둔 모델인데 Ollama가 꺼져 있으면 \"설정에서 설치하세요\"가 떠서, 따르면 같은 모델을 5GB 넘게 또 받게 됐습니다. 이제 \"Ollama를 켜 주세요\"로 정확히 안내하고, 설정에도 다시 받을 필요가 없다는 안내가 함께 나옵니다.\n\n### 변경 (내부 정리)\n- **앱 기반 구성 요소 최신화** — 화면·창·자동 업데이트를 이루는 기반 구성 요소를 최신 안정 버전으로 올렸습니다. 사용 방법은 그대로입니다.",
+  "pub_date": "2026-10-17T01:16:34Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNGwrTUl5TFdTR0l6cnlHbVdqQURNY2YzUE9ZYmhJbDZJWWcrcFIwcmh0UGdCSUdJa0kxSm01NENRMUMyeFVGYXhUejFGZUJQRHBNS2J2QlRSck1IMmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMTcwNDIxCWZpbGU6R29sZCBIYW5kIFRyYWRlLmFwcC50YXIuZ3oKcGhKQjdkbXRYeTNaWlVJL1NTWGNFRHgwWWJpWlpPeUlpRHFBQXNJZWtXZENKZW5mYVBEUEcrYzR6MzlRbE1KQWZnbmpyYWNpZ2NGVGJvbEoxN1BXQWc9PQo=",
-      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.6/Gold.Hand.Trade.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNGhQSVg0VGhoUFh4OCtNWUlvVW1Db1BzZUR5WWJCOVZoK0tySzJ5ZHIweW5nc3ZWSW10blVOaEMvZ3dhbHY1azY5OE5sOGZGL1hQU0ZYa3o0U0tNWHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTk3NzU3CWZpbGU6R29sZCBIYW5kIFRyYWRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjUuNwpWNHB5dkVKenBZekxIU3BFZ1F5VzRzZU1mb3FNZkhxUjZURUg2RmViNzRINExYNDExZFVLRWdNUy9RN1M3cGltb0JLUnZkd0pUUWhjSEFjZUVTRTVDQT09Cg==",
+      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.7/Gold.Hand.Trade.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNG1jT0JRcUY5S095ZkFNMGo2VWUvQ3k3OVFHWkZVbEp6SzVDanpKcWtyZHdhUVZlK1hiSUgxM3RzQmw2WTJVQ0JhN1VzeUU1VW5oN0NjVFZHVm9UQlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMTcwNjgzCWZpbGU6R29sZCBIYW5kIFRyYWRlXzAuNS42X3g2NC1zZXR1cC5leGUKaEN6WElPc1dNcXludk0vVXJLUG5MOHNTa2JRWDM4VnFRSFBSN3hUbm5uRjBaeEZrTjZlTHloL0JFNzRMWnZQQlIyZGlmclhkODU0LytqeENxdVllQ0E9PQo=",
-      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.6/Gold.Hand.Trade_0.5.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNGh0eXkxeExOVlpwbFdISHBZWE9uSU12Q0xVRTR1bDE5TU9jZDU4dEg5a284YTJDQnQ2MDRRWkN3RTArVlVMZTBpcndvcDM4RC9iUGx3ankwZDJxTUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTk5NzgyCWZpbGU6R29sZCBIYW5kIFRyYWRlXzAuNS43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNwpIdEpZZGFlSkNkbzdnNHJ0cXFhd1hyeDMxYTJMVms3Z0J4MlVuUXFhb2tkcU1CRlhoNVU5dnV0UmV5a1VSUXIvSzRzeE9QL28xbTk1bG1veGlPVlNCdz09Cg==",
+      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.7/Gold.Hand.Trade_0.5.7_x64-setup.exe"
     }
   }
 }
