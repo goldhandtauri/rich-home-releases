@@ -1,15 +1,15 @@
 {
-  "version": "0.5.7",
-  "notes": "## [v0.5.7] — 2026-10-17\n\n### 추가\n- **금손매 AI가 이미 켜져 있는 Ollama를 함께 사용** — 같은 맥에 Ollama가 켜져 있고 같은 모델이 받아져 있으면, 금손매가 모델을 따로 띄우지 않고 그 Ollama로 답합니다. 모델 파일과 메모리를 두 번 쓰지 않습니다. 설정 화면에 'Ollama 공용' 표시가 붙고, 다른 앱이 쓰고 있을 수 있어 공용 모델은 금손매에서 지우지 않습니다.\n\n### 수정\n- **Ollama가 꺼져 있을 때 엉뚱한 '모델 설치' 안내가 뜨던 문제** — Ollama로만 받아둔 모델인데 Ollama가 꺼져 있으면 \"설정에서 설치하세요\"가 떠서, 따르면 같은 모델을 5GB 넘게 또 받게 됐습니다. 이제 \"Ollama를 켜 주세요\"로 정확히 안내하고, 설정에도 다시 받을 필요가 없다는 안내가 함께 나옵니다.\n\n### 변경 (내부 정리)\n- **앱 기반 구성 요소 최신화** — 화면·창·자동 업데이트를 이루는 기반 구성 요소를 최신 안정 버전으로 올렸습니다. 사용 방법은 그대로입니다.",
-  "pub_date": "2026-10-17T01:16:34Z",
+  "version": "0.5.8",
+  "notes": "## [v0.5.8] — 2026-11-28\n\n### 추가\n- **앱 이름이 컴퓨터 언어를 따라갑니다** — 한국어 환경에서는 '금손매', 일본어 환경에서는 '金手トレード', 그 밖의 언어에서는 'Gold Hand Trade' 로 보입니다. 맥의 Dock·Finder·메뉴 막대·권한 요청 창, Windows 작업 표시줄의 창 이름, 앱 상단 제목이 모두 같은 이름으로 맞춰집니다. Windows 시작 메뉴의 바로가기 이름은 지금처럼 'Gold Hand Trade' 입니다.\n\n### 수정\n- **9월 14일 KRX 거래시간 개편 반영** — NXT 비편입 종목을 16:00~18:00 에 주문하면 폐지된 시간외 단일가로 나가 거부되던 문제를 고쳤습니다. 이제 KRX 애프터마켓 지정가로 접수되고, 막혀 있던 18:00~20:00 주문도 가능합니다. NXT 편입 종목은 NXT 가 쉬는 08:50~09:00 에 주문을 받지 않고 자동매매도 잠시 기다립니다.\n- **텔레그램 원격주문 안전장치 보강** — 앱이 꺼져 있던 동안 보낸 \"매수\"·\"네\" 메시지가 나중에 다시 처리될 수 있던 문제, 원격주문을 껐다가 바로 켜면 메시지를 못 받던 문제를 고쳤습니다. 하루·1회 금액 상한은 여러 주문이 겹쳐도 넘지 않게 한 번에 검사하고, 오늘 쓴 금액을 확인하지 못하면 주문을 거부합니다.\n- **원격·AI 채팅 주문의 개장일 확인** — 오늘이 개장일인지 확인하지 못하면 주문을 그대로 보내던 것을 거부하도록 바꿨습니다.\n- **앱 안정성** — 드물게 한 기능의 오류가 다른 기능까지 멈추게 하던 경우를 막았고, 비밀번호 설정·확인 중 화면이 잠깐 굳던 현상을 줄였습니다.\n\n### 변경\n- **알림 감시가 창이 가려져도 늦지 않습니다** — 5% 이동·투자전략·공모주·무료 리서치·유튜브 새 영상 알림과 공지 받기를 앱 내부에서 따로 돌리도록 옮겼습니다. 창을 숨겨 두거나 화면을 새로고침해도 알림이 늦어지거나 같은 알림이 다시 오지 않습니다.\n- **시세 서버 불통 판단을 하나로** — 창마다 따로 판단해 어떤 창은 '끊김', 어떤 창은 '정상'으로 갈리던 것을 앱 전체가 같은 판단을 쓰도록 맞췄습니다.",
+  "pub_date": "2026-11-28T12:16:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNGhQSVg0VGhoUFh4OCtNWUlvVW1Db1BzZUR5WWJCOVZoK0tySzJ5ZHIweW5nc3ZWSW10blVOaEMvZ3dhbHY1azY5OE5sOGZGL1hQU0ZYa3o0U0tNWHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTk3NzU3CWZpbGU6R29sZCBIYW5kIFRyYWRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjUuNwpWNHB5dkVKenBZekxIU3BFZ1F5VzRzZU1mb3FNZkhxUjZURUg2RmViNzRINExYNDExZFVLRWdNUy9RN1M3cGltb0JLUnZkd0pUUWhjSEFjZUVTRTVDQT09Cg==",
-      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.7/Gold.Hand.Trade.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNHVRQVNQWXk5TjVmY2tqZERGRFZiakNiZ0pRMUFyNnZWd1BwZ0NVR2R5eWxlUisrLzJTUUorbmM0cEhsa3kwQi9FRW4xT3pLdkxqQ1FiLzJ0U3pBNVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY3MjUzCWZpbGU6R29sZCBIYW5kIFRyYWRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjUuOAo0SE5IK0x3alFJTFB0MFFBWjVsZi9jcTYvek9zSDFVR3c4VE96YnBEU3lQYmdRTTRQWkhlZWtoSmdTRTBrd1lEUWZnV0hUT0VnL2RpUE9vTFFHeHZCQT09Cg==",
+      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.8/Gold.Hand.Trade.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNGh0eXkxeExOVlpwbFdISHBZWE9uSU12Q0xVRTR1bDE5TU9jZDU4dEg5a284YTJDQnQ2MDRRWkN3RTArVlVMZTBpcndvcDM4RC9iUGx3ankwZDJxTUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTk5NzgyCWZpbGU6R29sZCBIYW5kIFRyYWRlXzAuNS43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNwpIdEpZZGFlSkNkbzdnNHJ0cXFhd1hyeDMxYTJMVms3Z0J4MlVuUXFhb2tkcU1CRlhoNVU5dnV0UmV5a1VSUXIvSzRzeE9QL28xbTk1bG1veGlPVlNCdz09Cg==",
-      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.7/Gold.Hand.Trade_0.5.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNHBSbjRiTFIwRSs0NzUzM2cyaXNwRkpRb1lwK2FCd2xBdEhhamdiRVVRZjJwY0F3K3NKZExpYVpMRXVnVTIyclE0K2UrUGVVanhEWVp3Mk5KWmpPWGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY4MTg0CWZpbGU6R29sZCBIYW5kIFRyYWRlXzAuNS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOAo4Zkl0Umh6VWFkZjlaUHphZFZjMVhiT3E2M25YOFp3bmNDUjFQbVVNMmdaZ1hMS3l6bUUydkwyaDhmTmh4OGJhMHV2NXlYaWc5SEplbzZPYUNpSDlDZz09Cg==",
+      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.8/Gold.Hand.Trade_0.5.8_x64-setup.exe"
     }
   }
 }
