@@ -1,15 +1,15 @@
 {
-  "version": "0.5.8",
-  "notes": "## [v0.5.8] — 2026-11-28\n\n### 추가\n- **앱 이름이 컴퓨터 언어를 따라갑니다** — 한국어 환경에서는 '금손매', 일본어 환경에서는 '金手トレード', 그 밖의 언어에서는 'Gold Hand Trade' 로 보입니다. 맥의 Dock·Finder·메뉴 막대·권한 요청 창, Windows 작업 표시줄의 창 이름, 앱 상단 제목이 모두 같은 이름으로 맞춰집니다. Windows 시작 메뉴의 바로가기 이름은 지금처럼 'Gold Hand Trade' 입니다.\n\n### 수정\n- **9월 14일 KRX 거래시간 개편 반영** — NXT 비편입 종목을 16:00~18:00 에 주문하면 폐지된 시간외 단일가로 나가 거부되던 문제를 고쳤습니다. 이제 KRX 애프터마켓 지정가로 접수되고, 막혀 있던 18:00~20:00 주문도 가능합니다. NXT 편입 종목은 NXT 가 쉬는 08:50~09:00 에 주문을 받지 않고 자동매매도 잠시 기다립니다.\n- **텔레그램 원격주문 안전장치 보강** — 앱이 꺼져 있던 동안 보낸 \"매수\"·\"네\" 메시지가 나중에 다시 처리될 수 있던 문제, 원격주문을 껐다가 바로 켜면 메시지를 못 받던 문제를 고쳤습니다. 하루·1회 금액 상한은 여러 주문이 겹쳐도 넘지 않게 한 번에 검사하고, 오늘 쓴 금액을 확인하지 못하면 주문을 거부합니다.\n- **원격·AI 채팅 주문의 개장일 확인** — 오늘이 개장일인지 확인하지 못하면 주문을 그대로 보내던 것을 거부하도록 바꿨습니다.\n- **앱 안정성** — 드물게 한 기능의 오류가 다른 기능까지 멈추게 하던 경우를 막았고, 비밀번호 설정·확인 중 화면이 잠깐 굳던 현상을 줄였습니다.\n\n### 변경\n- **알림 감시가 창이 가려져도 늦지 않습니다** — 5% 이동·투자전략·공모주·무료 리서치·유튜브 새 영상 알림과 공지 받기를 앱 내부에서 따로 돌리도록 옮겼습니다. 창을 숨겨 두거나 화면을 새로고침해도 알림이 늦어지거나 같은 알림이 다시 오지 않습니다.\n- **시세 서버 불통 판단을 하나로** — 창마다 따로 판단해 어떤 창은 '끊김', 어떤 창은 '정상'으로 갈리던 것을 앱 전체가 같은 판단을 쓰도록 맞췄습니다.",
-  "pub_date": "2026-11-28T12:16:40Z",
+  "version": "0.5.9",
+  "notes": "## [v0.5.9] — 2026-11-28\n\n### 수정\n- **커뮤니티가 다시 열립니다** — 커뮤니티 창에 연결 오류가 뜨며 글이 보이지 않던 문제를 고쳤습니다. 커뮤니티 서버를 새로 옮겨 이번 버전부터 다시 글을 읽고 쓸 수 있습니다. 서버를 옮기면서 이전에 올라온 글은 이어지지 않습니다.\n- **커뮤니티에서 이미 차단한 사람을 다시 차단하면 오류가 나던 문제** — 이제 조용히 그대로 차단된 상태로 둡니다.\n\n### 보안\n- **커뮤니티 권한 보강** — 일반 사용자가 운영자 권한을 얻을 수 있던 문제를 막았습니다.",
+  "pub_date": "2026-11-28T14:49:53Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNHVRQVNQWXk5TjVmY2tqZERGRFZiakNiZ0pRMUFyNnZWd1BwZ0NVR2R5eWxlUisrLzJTUUorbmM0cEhsa3kwQi9FRW4xT3pLdkxqQ1FiLzJ0U3pBNVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY3MjUzCWZpbGU6R29sZCBIYW5kIFRyYWRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjUuOAo0SE5IK0x3alFJTFB0MFFBWjVsZi9jcTYvek9zSDFVR3c4VE96YnBEU3lQYmdRTTRQWkhlZWtoSmdTRTBrd1lEUWZnV0hUT0VnL2RpUE9vTFFHeHZCQT09Cg==",
-      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.8/Gold.Hand.Trade.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNG5FSFBPMHdyTlpNKzhUeFhoVm1ZTFc0d2U4aGpEL1FLUVViWEJHa3B5NmxLQVAyM1NSRTgxcnh4RkJMYnVjalh0YXF4cEhSZVRDVWlrekZEZDZqNFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc1NzU1CWZpbGU6R29sZCBIYW5kIFRyYWRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjUuOQpkc2s2bHZmVHlZNDg2RHc5RURsRi9JQ3ZBSlpRamlRYldhcGNYWmZyY2RSc2Rtc3Zqd01XK1NHUHIzWURBWUdzeCtOQ25qN2lhYVZBQmhKS2ZBTWJBdz09Cg==",
+      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.9/Gold.Hand.Trade.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNHBSbjRiTFIwRSs0NzUzM2cyaXNwRkpRb1lwK2FCd2xBdEhhamdiRVVRZjJwY0F3K3NKZExpYVpMRXVnVTIyclE0K2UrUGVVanhEWVp3Mk5KWmpPWGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY4MTg0CWZpbGU6R29sZCBIYW5kIFRyYWRlXzAuNS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOAo4Zkl0Umh6VWFkZjlaUHphZFZjMVhiT3E2M25YOFp3bmNDUjFQbVVNMmdaZ1hMS3l6bUUydkwyaDhmTmh4OGJhMHV2NXlYaWc5SEplbzZPYUNpSDlDZz09Cg==",
-      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.8/Gold.Hand.Trade_0.5.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFVqUXB4UllqNHNDZTc3VE1McWUvZmJGUHAzcE1hZ3NuWFNpR2pWQnEzdUd5S2FTVmRIMDR0RmhBaVBMK0VDZTVRSDJpbXVLUWFUMUY4VDFMcmgxTlo4cVAwQysvdndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc3Mzc1CWZpbGU6R29sZCBIYW5kIFRyYWRlXzAuNS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOQpWSG9MbmIrdERObjIrckNYbC9FWWI1cUxDSkdSNWMwSWdzeHMxUno3b0wyVzJBVk9kWGZqOEpVNE1Pd3VQRDNDd0o0cWpVMHMwQTFuc1QzVm96bnJEUT09Cg==",
+      "url": "https://github.com/goldhandtauri/rich-home-releases/releases/download/v0.5.9/Gold.Hand.Trade_0.5.9_x64-setup.exe"
     }
   }
 }
